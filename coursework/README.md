@@ -112,7 +112,6 @@ recommender_json/
 │   ├── training_report.json
 │   └── runs/
 │       └── metrics_baseline_300_users_100_neg_seed42.csv
-└── screenshots/
 ```
 
 ## Ограничение текущих данных
