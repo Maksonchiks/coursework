@@ -1,0 +1,83 @@
+[
+  {
+    "time": "07.12.2026 05:53:39",
+    "users": 300,
+    "negatives": 100,
+    "seed": 42,
+    "best_model": "Gradient Boosting",
+    "best_ndcg": 0.7685668883046977,
+    "snapshot": "results/runs/metrics_baseline_300_users_100_neg_seed42.csv"
+  },
+  {
+    "time": "07.12.2026 09:45:17",
+    "users": 300,
+    "negatives": 100,
+    "seed": 1513671365,
+    "best_model": "Gradient Boosting",
+    "best_ndcg": 0.7718829393208813,
+    "snapshot": "results/runs/metrics_20261207_094517_304173.csv"
+  },
+  {
+    "time": "07.12.2026 09:45:25",
+    "users": 300,
+    "negatives": 100,
+    "seed": 1513671365,
+    "best_model": "Gradient Boosting",
+    "best_ndcg": 0.7718829393208813,
+    "snapshot": "results/runs/metrics_20261207_094525_783097.csv"
+  },
+  {
+    "time": "07.12.2026 09:45:52",
+    "users": 300,
+    "negatives": 100,
+    "seed": 2580639345,
+    "best_model": "Gradient Boosting",
+    "best_ndcg": 0.7604503267106488,
+    "snapshot": "results/runs/metrics_20261207_094552_661739.csv"
+  },
+  {
+    "time": "07.12.2026 09:46:00",
+    "users": 300,
+    "negatives": 100,
+    "seed": 720463789,
+    "best_model": "Gradient Boosting",
+    "best_ndcg": 0.7627502667474977,
+    "snapshot": "results/runs/metrics_20261207_094600_254537.csv"
+  },
+  {
+    "time": "07.12.2026 09:46:08",
+    "users": 300,
+    "negatives": 100,
+    "seed": 1554412145,
+    "best_model": "Gradient Boosting",
+    "best_ndcg": 0.774298384325901,
+    "snapshot": "results/runs/metrics_20261207_094608_206470.csv"
+  },
+  {
+    "time": "07.12.2026 09:50:24",
+    "users": 6022,
+    "negatives": 200,
+    "seed": 1110533085,
+    "best_model": "Gradient Boosting",
+    "best_ndcg": 0.669369761202277,
+    "snapshot": "results/runs/metrics_20261207_095024_380263.csv"
+  },
+  {
+    "time": "07.12.2026 09:50:53",
+    "users": 300,
+    "negatives": 100,
+    "seed": 372357111,
+    "best_model": "Gradient Boosting",
+    "best_ndcg": 0.7686309960726267,
+    "snapshot": "results/runs/metrics_20261207_095053_382123.csv"
+  },
+  {
+    "time": "07.12.2026 10:10:55",
+    "users": 300,
+    "negatives": 100,
+    "seed": 3806095702,
+    "best_model": "Gradient Boosting",
+    "best_ndcg": 0.7621515439242557,
+    "snapshot": "results/runs/metrics_20261207_101055_210950.csv"
+  }
+]
